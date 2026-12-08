@@ -66,15 +66,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 31 October 2025 - To: 31 October 2026
+From: 08 December 2025 - To: 08 December 2026
 
-Total Time: 956 hrs 8 mins
+Total Time: 959 hrs 34 mins
 
-TypeScript   451 hrs 1 min         ############-------------   47.17 %
-Markdown     194 hrs 2 mins        #####--------------------   20.29 %
-Other        152 hrs 8 mins        ####---------------------   15.91 %
-JSON         57 hrs 24 mins        ##-----------------------   06.00 %
-HTML         23 hrs 52 mins        #------------------------   02.50 %
+TypeScript    408 hrs 56 mins       ###########--------------   42.62 %
+Markdown      209 hrs 8 mins        #####--------------------   21.80 %
+Other         182 hrs 17 mins       #####--------------------   19.00 %
+JSON          46 hrs 5 mins         #------------------------   04.80 %
+HTML          24 hrs 2 mins         #------------------------   02.51 %
 ```
 
 <!--END_SECTION:waka-->
